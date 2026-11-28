@@ -21,8 +21,8 @@ Veja bem, o problema é que tomar bicarbonato do jeito errado, e na hora errada,
 **[Mulher 1 — depoimento]** [8]
 Eu tentei aquela coisa da água com bicarbonato do TikTok por 3 meses, toda manhã. Tudo o que ganhei foi refluxo. Depois mudei para o ritual de verdade que a Dra. Jordan mostrou, de noite, e olha o que aconteceu. Perdi [10] libras nos primeiros 7 dias e [37] libras em menos de 2 meses. Pela primeira vez desde o meu segundo bebê, eu realmente me reconheci no espelho de novo. [tipicidade]
 
-**[Mulher 2 — depoimento, pós-parto]** [8]
-Depois do parto, eu estava [38] libras mais pesada do que antes da gravidez. Graças a Deus encontrei o vídeo da Dra. Jordan ensinando o verdadeiro ritual do bicarbonato. Comecei há 2 meses e já peso menos do que antes de engravidar. Meu marido disse que parece que eu tenho 25 anos de novo. Toda mulher devia testar isso antes do Natal. [tipicidade]
+**[Mulher 2 — depoimento, 50 e poucos, menopausa]** [8]
+Depois da menopausa, eu estava [38] libras mais pesada do que aos 40. Mesma comida, mesma vida, e a barriga só crescia. Graças a Deus encontrei o vídeo da Dra. Jordan ensinando o verdadeiro ritual do bicarbonato, o de antes de dormir. Comecei há 2 meses e já peso menos do que no meu aniversário de 40. Meu marido disse que parece que eu voltei no tempo. Toda mulher depois dos 40 devia testar isso antes do Natal. [tipicidade]
 
 **[Dra. Kathleen Jordan]** [9, 10, 11]
 Então, preste muita atenção, porque este ritual pode ser feito na sua própria cozinha. E, se você seguir a receita do jeito que eu vou mostrar, vai ter um corpo magro, bonito e saudável antes de o Natal chegar. Mas, por favor, não exagere.
