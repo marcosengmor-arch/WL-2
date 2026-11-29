@@ -42,4 +42,4 @@
 - "how do people actually achieve BalanceMelt" → get.
 - "punishing me with interest and inflation adjustment" → "with interest".
 - Sem fonte: "10 times faster / 6 times more" atribuído à Frontiers in Pharmacology; "10 times more powerful than Mounjaro" (o vídeo do Diamantas só mostra "mais rápido").
-- Pessoa real com cargo errado: Kyle Diamantas não é o chefe da FDA (é vice-comissário de alimentos); o comissário é Marty Makary.
+- **Corrigido em 29/11 (verificado):** Kyle Diamantas É o chefe da FDA, como comissário interino desde 15/05/2026, depois que Marty Makary renunciou em 12/05/2026 (antes ele era vice-comissário de alimentos). O ajuste é outro: ele é advogado (JD), não médico, então "Dr. Kyle Diamantas" está errado; o certo é "Kyle Diamantas" e, se quiser o cargo exato, "acting FDA commissioner". Fontes: fda.gov/about-fda/fda-commissioner; NPR e CNN, 12/05/2026; Wikipedia (Kyle Diamantas).
