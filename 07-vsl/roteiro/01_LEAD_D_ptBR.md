@@ -1,5 +1,7 @@
 # ROTEIRO — LEAD D (variante "caixinha", Valerie na cozinha) — v2 PT-BR (29/11)
 
+> **29/11: absorvida na lead C v2** (`01_LEAD_C_ptBR.md`), por decisão do usuário. Mantida aqui como referência.
+
 **Base:** lead da AlkaMelt com a Oprah na cozinha (caixinha de bicarbonato → 40 anos de dieta → injeções e reganho → a expert explica GLP-1/GIP → a receita → resultado → tapete vermelho / segredo de Hollywood → Today → Big Pharma), entregue pelo usuário. Adaptada só no necessário: Valerie Bertinelli (fatos documentados), Dra. Kathleen Jordan / Midi Health (autoridade), The $1 Bedtime Soda Ritual, o mecanismo (ácido, não "acúmulo tóxico"), o motivo de a receita da internet não funcionar (▲), The Drew Barrymore Show, supressão + pressão sobre a Midi. Números em [colchetes] com tipicidade.
 
 ---
