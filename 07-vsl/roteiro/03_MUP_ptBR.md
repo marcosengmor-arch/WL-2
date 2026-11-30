@@ -144,15 +144,15 @@ Ai meu Deus... isso é assustador demais.
 
 **[Sunny Anderson]**
 
-A produção separou a matéria da ABC News, vamos assistir.
+A produção separou a matéria da NBC News, vamos assistir.
 
-**[Trecho Midiático da ABC News]**
+**[Trecho Midiático da NBC News]**
 
 Hoje à noite, um novo alerta da FDA. Pacientes que tomam medicamentos para perda de peso à base de GLP-1 estão enfrentando um risco potencialmente maior de desenvolver a rara condição ocular NAION, que pode levar à perda súbita e permanente da visão.
 
 A agência orientou empresas como a Novo Nordisk, fabricante do Ozempic, e a Eli Lilly, fabricante do ▲ Mounjaro, a incluírem informações sobre a condição em suas bulas.
 
-▲ Uma enfermeira teve que abandonar o emprego e agora não consegue mais ler. Ela estava tomando GLP-1 para emagrecer e perdeu a visão do olho direito. Tem sido muito difícil.
+Diane Wirth teve que abandonar o emprego de enfermeira e agora não consegue mais ler. Ela estava tomando GLP-1 para emagrecer e perdeu a visão do olho direito. Tem sido muito difícil.
 
 **[Drew Barrymore]**
 
@@ -173,7 +173,7 @@ Mas você está dizendo que esse ritual alcalino de bicarbonato consegue, de fat
 ---
 
 ### Notas (v7)
-- ▲ Correções aplicadas: nome do MUP com cartela (substitui "as células apagam junto"); 1945 sem contradição ("a menopausa chegava pra elas também… o solo continuava limpo"); estômago → intestino ("despeja ácido no intestino, noite após noite"); loop do consultório pago em "Nada estava quebrado em você"; 60+ → "depois da menopausa" (sai "os riscos superam de longe"); bula só com o que está nela (sai "pele derretendo em flacidez"; "bula dessas canetas"; "alerta em tarja preta para tumor de tireoide"); FDA sem "emergencial / agressivo"; "Monjaro" → Mounjaro; paciente da ABC anonimizada ("Diane Wirth" não aparece na cobertura indexada; se o clipe real trouxer o nome, ele volta); solução sem "anos… vários meses" e sem "100% segura"; cortes de redundância ("agarra cada libra com unhas e dentes"; "Nunca foi culpa sua" → "Nunca foi."); digitação.
+- ▲ Correções aplicadas: nome do MUP com cartela (substitui "as células apagam junto"); 1945 sem contradição ("a menopausa chegava pra elas também… o solo continuava limpo"); estômago → intestino ("despeja ácido no intestino, noite após noite"); loop do consultório pago em "Nada estava quebrado em você"; 60+ → "depois da menopausa" (sai "os riscos superam de longe"); bula só com o que está nela (sai "pele derretendo em flacidez"; "bula dessas canetas"; "alerta em tarja preta para tumor de tireoide"); FDA sem "emergencial / agressivo"; "Monjaro" → Mounjaro; matéria trocada para a NBC News e Diane Wirth mantida (verificado 30/11: enfermeira de 66 anos, da Geórgia, tomava Wegovy, perdeu a visão do olho direito, processa a Novo Nordisk; cobertura NBC/Today); solução sem "anos… vários meses" e sem "100% segura"; cortes de redundância ("agarra cada libra com unhas e dentes"; "Nunca foi culpa sua" → "Nunca foi."); digitação.
 - Mantido como decisão do usuário: "uma em cada dez" em 1945 (sem dado nacional da época), "5 vezes mais difícil" (sem fonte), "hormônios secretos".
 - Opcional: o recap da Drew pode citar o nome ("Depois dos 40, vem o Estrogen Blackout: o escudo cai…").
 - Fontes do bloco: FDA, atualização de bula da classe GLP-1 (NAION), 09/11/2026 (CNN, BioSpace, ABC News); bula do Zepbound (náusea, vômito, prisão de ventre, queda de cabelo, pancreatite, tarja preta de tumor de tireoide).

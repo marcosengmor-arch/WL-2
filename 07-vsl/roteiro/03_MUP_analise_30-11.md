@@ -38,3 +38,15 @@
 - **Digitação:** "Dra. Kathleen Jordan]" sem colchete; "injeçoes"; "Monjaro".
 
 Fontes: CNN, 09/11/2026 (FDA orders new eye risk warnings for Ozempic, Zepbound); BioSpace (class-wide GLP-1 label update, NAION); ABC News (FDA orders new warning on GLP-1 drugs); bula do Zepbound (accessdata.fda.gov / DailyMed).
+
+## Verificação da versão do usuário (30/11, segunda rodada)
+- ✓ Estrogen Blackout nomeado; ✓ 1945 com "a menopausa chegava pra elas também"; ✓ NBC News + Diane Wirth são reais (NBC/Today: enfermeira de 66 anos, Geórgia, Wegovy, olho direito, processo contra a Novo Nordisk). A anonimização sugerida antes não é necessária.
+- 🔴 1945: "O escudo protetor do intestino delas permanecia intocado" logo depois de "O estrogênio caía igual" se contradiz (o estrogênio É o escudo). Trocar por "O escudo saía de cena, mas o solo continuava limpo."
+- 🔴 "Stanford Center for Metabolic Health": o centro real chama Stanford Metabolic Health Center e estuda perfil metabólico de recém-nascidos e crianças; não há estudo dele sobre reganho. Atribuição inventada a instituição real. Fonte real disponível: revisão sistemática da Universidade de Oxford no BMJ (Sam West e colegas): depois de parar os remédios, o peso volta cerca de 4 vezes mais rápido do que depois de programas de dieta, e volta ao peso inicial em cerca de 1,7 ano.
+- 🔴 "Os riscos superam de longe qualquer resultado" (+ "forçar hormônios sintéticos…"): desfaz a concessão e põe na boca da Dra. Jordan (real; a Midi receita GLP-1) uma posição oposta à dela.
+- 🔴 Bula do Mounjaro: "pele derretendo em flacidez" não está na bula. Queda de cabelo está confirmada na bula do Zepbound (≥5%); para o Mounjaro não confirmei. Tumor de tireoide é alerta em tarja preta (base em ratos).
+- 🟡 "Alerta emergencial sobre um novo risco agressivo": a FDA fala em risco potencial e raro; o fato é a inclusão do alerta na bula de toda a classe (09/11/2026).
+- 🟡 "Anos pesquisando… depois de vários meses" (contradição) e "100% segura" (veto).
+- 🟡 Estômago → intestino ("corrói por dentro em puro ácido noturno" → "só deixou o seu intestino mais ácido").
+- 🟡 Loop do consultório continua sem pagamento.
+- Digitação: "Dra. Kathleen Jordan]", "injeçoes", "Monjaro".
