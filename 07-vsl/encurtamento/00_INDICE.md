@@ -1,0 +1,28 @@
+# Encurtamento bloco a bloco — base: "S419 Copy VSL 8D — The $1 Alcaline Ritual — BalanceMelt" (30/11)
+
+Base única: `00_BASE_S419_8D_The_1_Alcaline_Ritual_ptBR.txt` (texto extraído do docx do usuário). Skill: encurtador-vsl-pro (meta 30–40% por bloco; duas passadas; nada inventado). Cada bloco encurtado vai em `NN_<bloco>.md`.
+
+| Bloco | Linhas na base | Palavras | Status |
+|---|---|---|---|
+| Lead 01 | 1–76 | 1.201 | — |
+| Lead 02 | 77–164 | 1.337 | — |
+| Lead 03 | 165–212 | 857 | — |
+| Background Story | 213–270 | 705 | — |
+| Emotional Story | 271–376 | 1.179 | — |
+| Problem Mechanism | 379–550 | 1.666 | — |
+| Solution Mechanism I | 551–590 | 334 | — |
+| Demonstration | 591–660 | 483 | — |
+| Solution Mechanism II | 661–754 | 1.065 | — |
+| Product Build Up | 755–960 | 1.942 | — |
+| Product Presentation | 963–1042 | 750 | — |
+| FDA efficacy test | 1043–1096 | 632 | — |
+| Testimonials | 1097–1176 | 737 | — |
+| Formula Customization | 1177–1260 | 619 | — |
+| Increasing AOV | 1261–1300 | 427 | — |
+| Scarcity and Anchoring | 1301–1346 | 383 | — |
+| Pitch | 1347–1390 | 432 | — |
+| Full Refund & Scarcity | 1391–1430 | 419 | — |
+| Step-by-Step Purchase Guide | 1433–1494 | 620 | — |
+| Guarantee | 1495–1526 | 297 | — |
+| Bonus | 1527–1668 | 1.184 | — |
+| Dual Path Close | 1669–1726 | 513 | — |
