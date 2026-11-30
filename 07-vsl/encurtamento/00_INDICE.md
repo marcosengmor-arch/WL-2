@@ -5,7 +5,7 @@ Base única: `00_BASE_S419_8D_The_1_Alcaline_Ritual_ptBR.txt` (texto extraído d
 | Bloco | Linhas na base | Palavras | Status |
 |---|---|---|---|
 | Lead 01 | 1–76 | 1.201 | — |
-| Lead 02 | 77–164 | 1.337 | ✓ 936 (−30%) → `02_Lead_02.md` |
+| Lead 02 | 77–164 | 1.337 | ✓ 938 (−30%) → `02_Lead_02.md` |
 | Lead 03 | 165–212 | 857 | ✓ 599 (−30%) → `03_Lead_03.md` |
 | Background Story | 213–270 | 705 | — |
 | Emotional Story | 271–376 | 1.179 | — |
