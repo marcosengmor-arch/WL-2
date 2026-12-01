@@ -6,7 +6,7 @@ Girls, you have no idea! We're back with the wonderful Valerie Bertinelli, who a
 
 [Sunny Anderson]
 
-And she's going to open her heart, no filter: the weight shooting up after 40, the creaky joints, the skin losing its firmness… Jenny Craig, the magazine cover, and then the cruel letdown of Ozempic. And when she quit the shots, the weight came roaring back. But that was only the start of her freedom.
+And she's going to open her heart, no filter: the weight shooting up after 40, the creaky joints, the skin losing its firmness… Jenny Craig, the People cover, and then the cruel letdown of Ozempic. And when she quit the shots, the weight came roaring back. But that was only the start of her freedom.
 
 [Drew Barrymore]
 
