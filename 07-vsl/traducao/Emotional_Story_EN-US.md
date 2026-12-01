@@ -78,7 +78,7 @@ That's when she told me about the $1 alkaline ritual, using baking soda and two 
 
 [Sunny Anderson]
 
-And speaking of her… Dr. Kathleen Jordan is here. An obesity specialist, trained at UCLA and Stanford, former chief medical officer of a San Francisco hospital, now chief medical officer and co-founder of Midi Health, a clinic treating women all across the country.
+And speaking of her… Dr. Kathleen Jordan is here. America's leading authority on weight loss, trained at UCLA and Stanford, former chief medical officer of a San Francisco hospital, now chief medical officer and co-founder of Midi Health, a clinic treating women all across the country.
 
 She's also the doctor to Hollywood actresses in, or past, menopause. Celebrities over 40 who took the injections, lost the weight, stopped… and gained back more than they lost.
 
