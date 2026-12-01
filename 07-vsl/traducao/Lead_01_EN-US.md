@@ -16,7 +16,7 @@ This 10-second alkaline ritual is so powerful it brought celebrities like Valeri
 
 Guys, this is unbelievable. Ever since I shared that I replaced my injections with this $1 baking soda ritual, dozens of fake recipes have gone viral. And I've been getting messages every day from women saying it's not working, or worse, that it's making them sick.
 
-But that's not the recipe I used. The real baking soda ritual, the one that helped me lose 17 pounds in 10 days and 47 in 3 months, came from Dr. Kathleen Jordan, a Stanford-trained obesity specialist, chief medical officer and co-founder of Midi Health, an advanced clinic that treats women all across the country.
+But that's not the recipe I used. The real baking soda ritual, the one that helped me lose 17 pounds in 10 days and 47 in 3 months, came from Dr. Kathleen Jordan, America's leading authority on weight loss, trained at Stanford, chief medical officer and co-founder of Midi Health, an advanced clinic that treats women all across the country.
 
 [Dra. Kathleen Jordan]
 
