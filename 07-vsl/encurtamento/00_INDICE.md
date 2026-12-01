@@ -13,7 +13,7 @@ Base única: `00_BASE_S419_8D_The_1_Alcaline_Ritual_ptBR.txt` (texto extraído d
 | Solution Mechanism I | 551–590 | 334 | ✓ 229 (−31%) → `07_Solution_Mechanism_I.md` |
 | Demonstration | 591–660 | 483 | ✓ 328 (−32%) → `08_Demonstration.md` |
 | Solution Mechanism II | 661–754 | 1.065 | ✓ 742 (−30%) → `09_Solution_Mechanism_II.md` |
-| Product Build Up | 755–960 | 1.942 | — |
+| Product Build Up | 755–960 | 1.942 | ✓ 1.359 (−30%) → `10_Product_Build_Up.md` |
 | Product Presentation | 963–1042 | 750 | — |
 | FDA efficacy test | 1043–1096 | 632 | — |
 | Testimonials | 1097–1176 | 737 | — |
