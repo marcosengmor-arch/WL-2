@@ -50,7 +50,7 @@ I started 2 months ago, and today I weigh less than I did on my 40th birthday! T
 
 So pay close attention, because you can make this ritual right in your own kitchen.
 
-And if you follow the recipe the way I'm about to show you, you'll have a slim, beautiful, healthy body before Christmas. But please, don't overdo it. This $1 alkaline ritual recipe will make you lose weight fast and steadily, without losing any muscle at all.
+And if you follow the recipe the way I'm about to show you, you'll have a slim, beautiful, healthy body before the holidays. But please, don't overdo it. This $1 alkaline ritual recipe will make you lose weight fast and steadily, without losing any muscle at all.
 
 There's no need to drink more than one glass a night. Doctors I trust completely are already calling this homemade ritual "Nature's Nighttime Mounjaro," because of its overwhelming power to transform women's bodies.
 

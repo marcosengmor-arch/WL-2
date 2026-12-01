@@ -230,6 +230,7 @@ Fixe na primeira rodada e repita igual. Referência do que já está fixado:
 | "Sem agulha. Sem enjoo. Sem dependência." | "No needles. No nausea. No dependency." | AlkaMelt |
 | "Se o botão estiver verde… Se estiver vermelho, você perdeu." | "If the button is green… If it's red, you missed it." | AlkaMelt |
 | "New Year, New Body" | "New Year, New Body" | BalanceMelt (campanha) |
+| "antes do Natal" / "antes das festas (de fim de ano)" | "before the holidays" (decisão 01/12: nunca "before Christmas", nunca "end-of-year parties") | BalanceMelt |
 
 ## 7. COMO ADAPTAR (e só isso)
 
