@@ -14,14 +14,15 @@ Base única: `00_BASE_S419_8D_The_1_Alcaline_Ritual_ptBR.txt` (texto extraído d
 | Demonstration | 591–660 | 483 | ✓ 328 (−32%) → `08_Demonstration.md` |
 | Solution Mechanism II | 661–754 | 1.065 | ✓ 742 (−30%) → `09_Solution_Mechanism_II.md` |
 | Product Build Up | 755–960 | 1.942 | ✓ 1.359 (−30%) → `10_Product_Build_Up.md` |
-| Product Presentation | 963–1042 | 750 | — |
-| FDA efficacy test | 1043–1096 | 632 | — |
-| Testimonials | 1097–1176 | 737 | — |
-| Formula Customization | 1177–1260 | 619 | — |
-| Increasing AOV | 1261–1300 | 427 | — |
-| Scarcity and Anchoring | 1301–1346 | 383 | — |
-| Pitch | 1347–1390 | 432 | — |
-| Full Refund & Scarcity | 1391–1430 | 419 | — |
+| Product Presentation | 963–1042 | 750 | ✓ 539 (−28%) → `11_Big_Offer.md` |
+| FDA efficacy test | 1043–1096 | 632 | ✓ 442 (−30%) → `11_Big_Offer.md` |
+| Testimonials | 1097–1176 | 737 | ✓ 517 (−30%) → `11_Big_Offer.md` |
+| Formula Customization | 1177–1260 | 619 | ✓ 411 (−34%) → `11_Big_Offer.md` |
+| Increasing AOV | 1261–1300 | 427 | ✓ 276 (−35%) → `11_Big_Offer.md` |
+| Scarcity and Anchoring | 1301–1346 | 383 | ✓ 273 (−29%) → `11_Big_Offer.md` |
+| Pitch | 1347–1390 | 432 | ✓ 305 (−29%) → `11_Big_Offer.md` |
+| Full Refund & Scarcity | 1391–1430 | 419 | ✓ 296 (−29%) → `11_Big_Offer.md` |
+| **Big Offer (8 sub-blocos)** | 963–1430 | **4.399** | **✓ 3.059 (−30,5%)** |
 | Step-by-Step Purchase Guide | 1433–1494 | 620 | — |
 | Guarantee | 1495–1526 | 297 | — |
 | Bonus | 1527–1668 | 1.184 | — |
