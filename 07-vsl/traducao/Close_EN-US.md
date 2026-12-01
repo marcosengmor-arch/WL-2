@@ -10,7 +10,7 @@ It's easy. First, you fill out a quick health profile. That's how we personalize
 
 After that, you just enter your shipping details and payment method, confirm the order, and that's it. Less than 60 seconds and your personalized order is confirmed and on its way.
 
-Most orders arrive in 3 to 5 business days, and when it does, you just take 5 drops every morning before breakfast. No complicated routines, no restrictive diets, no exhausting workouts. Just 5 drops, and your body gets to work.
+Most orders arrive in 3 to 5 business days, and when it does, you just take 5 drops every night before bed. No complicated routines, no restrictive diets, no exhausting workouts. Just 5 drops, and your body gets to work.
 
 Almost immediately, your gut starts reactivating its natural production of GLP-1 and GIP. Your brain finally gets the message: we're good, stop eating, and your metabolism goes back into fat-burning mode 24 hours a day, 7 days a week.
 
@@ -32,7 +32,7 @@ This was me 5 months ago: anxious, depressed, barely recognizing myself. After I
 
 I stopped taking photos, stopped looking in the mirror. I even started avoiding my husband, because I didn't want him to see me like that. But when my doctor told me about BalanceMelt, everything changed.
 
-5 drops every morning before breakfast. And now here I am, 47 pounds slimmer and wearing the jeans I haven't fit into since my 20s. My energy is back, my confidence is back, and my husband looks at me like we just started dating.
+5 drops every night before bed. And now here I am, 47 pounds slimmer and wearing the jeans I haven't fit into since my 20s. My energy is back, my confidence is back, and my husband looks at me like we just started dating.
 
 [Drew Barrymore]
 
