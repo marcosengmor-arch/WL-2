@@ -27,3 +27,9 @@ Base única: `00_BASE_S419_8D_The_1_Alcaline_Ritual_ptBR.txt` (texto extraído d
 | Guarantee | 1495–1526 | 297 | — |
 | Bonus | 1527–1668 | 1.184 | — |
 | Dual Path Close | 1669–1726 | 513 | — |
+
+## Rodada 2 (01/12) — sobre a versão enxuta do usuário
+| Bloco | Enxuta | Encurtado | Arquivo |
+|---|---|---|---|
+| Problem Mechanism | 1.649 | 1.154 (−30%) | `06_Problem_Mechanism.md` (mantidos: frase do privilégio, "forçar hormônios sintéticos… rebote", "Isso é bizarro", "neste exato segundo") |
+| Product Build Up | 1.871 | 1.308 (−30%) | `10_Product_Build_Up.md` |

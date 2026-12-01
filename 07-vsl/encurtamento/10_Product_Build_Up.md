@@ -80,21 +80,21 @@ E não foi só a Val. Várias celebridades mostraram as transformações nas red
 
 **[Drew Barrymore]**
 
-Nós convidamos algumas delas. Vamos ao vivo com a Eleanor, de Tulsa, Oklahoma. Oi, Eleanor, como foi com a fórmula da Dra. Jordan?
+Vamos ao vivo com algumas delas. Eleanor, de Tulsa, Oklahoma: como foi com a fórmula da Dra. Jordan?
 
 **[Depoimento 1]**
 
-Oi, Drew, oi, gente. No meu peso máximo, eu tinha uns 300 libras. A minha autoestima estava destruída, e eu tinha vergonha do espelho.
+No meu peso máximo, eu tinha uns 300 libras. A minha autoestima estava destruída, e eu tinha vergonha do espelho.
 
 Foi o fundo do poço. Aí encontrei a Dra. Jordan e comecei a usar as gotas de bicarbonato. E perdi 152 libras em só 5 meses, Drew. Eu me sinto uma mulher nova: mais confiante, mais bonita, mais viva.
 
 **[Dra. Kathleen Jordan]**
 
-Que lindo, Eleanor! E você tinha um desafio enorme com a tireoide, não é?
+E você tinha um desafio enorme com a tireoide, não é, Eleanor?
 
 **[Depoimento 1]**
 
-Tinha, doutora. Por anos, todo médico dizia que era impossível eu emagrecer por causa da tireoide. Estavam todos errados. Hoje compartilho a minha jornada nas redes pra que outras mulheres sintam o mesmo.
+Tinha, doutora. Por anos, todo médico dizia que era impossível eu emagrecer por causa da tireoide. Estavam todos errados.
 
 **[Drew Barrymore]**
 
@@ -102,21 +102,15 @@ Obrigada, Eleanor!
 
 **[Sunny Anderson]**
 
-Também recebemos a Melissa, de Knoxville, Tennessee. Seja bem-vinda, Melissa!
+Também temos a Melissa, de Knoxville, Tennessee.
 
 **[Depoimento 2]**
 
-Estou usando a fórmula da Dra. Jordan há 2 meses e meio e já perdi 67 libras. Antes, eu me sentia incompleta. Por fora, eu tinha tudo: uma família linda, 2 filhos crescidos, um emprego dos sonhos.
+Uso a fórmula da Dra. Jordan há 2 meses e meio e já perdi 67 libras. Antes, eu me sentia incompleta. Por fora, eu tinha tudo: uma família linda, 2 filhos crescidos, um emprego dos sonhos.
 
 Mas por dentro eu estava me afogando, porque eu não me amava mais. Achava que emagrecer depois de 2 filhos e da menopausa era impossível. E a minha rotina é maluca: trabalho em tempo integral, cuido dos meus filhos, da casa e da minha mãe. Não tinha tempo nem energia pra dieta complicada ou horas de treino.
 
-**[Dra. Kathleen Jordan]**
-
-Muitas mulheres passam por isso, Melissa. A fórmula foi pensada pra caber na sua rotina, sem sacrifício.
-
-**[Depoimento 2]**
-
-Foi a minha salvação, doutora! Mesmo na correria, perdi peso super rápido, sem mudar nada na rotina. Hoje eu me sinto maravilhosa no meu corpo. E não foi só o peso: ela me devolveu a autoconfiança e a capacidade de me amar de novo.
+Foi a minha salvação! Mesmo na correria, perdi peso super rápido, sem mudar nada na rotina. Hoje eu me sinto maravilhosa no meu corpo. E não foi só o peso: ela me devolveu a autoconfiança e a capacidade de me amar de novo.
 
 **[Drew Barrymore]**
 
@@ -156,7 +150,7 @@ Nada de extorsão de US$ 2.000 por mês como nas canetas, nem centenas de dólar
 
 **[Drew Barrymore]**
 
-Doutora, isso arrepia! E me contaram nos bastidores que quem está assistindo pode garantir até 4 frascos de graça hoje. É verdade?
+Me contaram nos bastidores que quem está assistindo pode garantir até 4 frascos de graça hoje. É verdade?
 
 **[Dra. Kathleen Jordan]**
 
