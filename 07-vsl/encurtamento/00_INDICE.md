@@ -10,7 +10,7 @@ Base única: `00_BASE_S419_8D_The_1_Alcaline_Ritual_ptBR.txt` (texto extraído d
 | Background Story | 213–270 | 705 | ✓ 493 (−30%) → `04_Background_Story.md` |
 | Emotional Story | 271–376 | 1.179 | ✓ 825 (−30%) → `05_Emotional_Story.md` |
 | Problem Mechanism | 379–550 | 1.666 | ✓ 1.167 (−30%) → `06_Problem_Mechanism.md` |
-| Solution Mechanism I | 551–590 | 334 | — |
+| Solution Mechanism I | 551–590 | 334 | ✓ 229 (−31%) → `07_Solution_Mechanism_I.md` |
 | Demonstration | 591–660 | 483 | — |
 | Solution Mechanism II | 661–754 | 1.065 | — |
 | Product Build Up | 755–960 | 1.942 | — |
