@@ -42,3 +42,18 @@ Critério: só texto falado (sem títulos, nomes, colchetes). Pitch medido até 
 | SodaTide (EN, real) | 12.324 | — | 64:40 (real, 196 ppm) |
 | Enxuta, Lead 03 (EN est.) | ~10.640 | 45:51 (PT) | ~59:47 |
 | Minha versão completa, Lead 03 (EN est.) | ~8.170 | 35:13 (PT) | ~45:55 |
+
+## Recontagem com os blocos ajustados pelo usuário (01/12)
+| Bloco | Enxuta | Ajustada | Minha versão |
+|---|---|---|---|
+| Problem Mechanism | 1.649 | 1.566 (−5%) | 1.154 |
+| Solution Mechanism I | 328 | 328 | 229 |
+| Demonstration | 482 | 482 | 328 |
+| Solution Mechanism II | 948 | 948 | 742 |
+| Product Build Up | 1.871 | 1.719 (−8%) | 1.308 |
+
+| Lead | Até $49 | a 238 ppm | ritmo AlkaMelt (EN est.) | Total | Total a 238 / AlkaMelt |
+|---|---|---|---|---|---|
+| Lead 01 | 11.129 | 46:46 | ~60:58 | 14.308 | 60:07 / ~78:22 |
+| Lead 02 | 11.244 | 47:15 | ~61:35 | 14.423 | 60:36 / ~79:00 |
+| Lead 03 | 10.679 | 44:52 | ~58:30 | 13.858 | 58:14 / ~75:54 |
