@@ -44,3 +44,19 @@ Controles (EN, minutagem real): AlkaMelt 7.131 palavras → 40:05 · Gumitide 10
 - L999/L1005/L1015: "Dr. Kyle Diamantas" — é JD, não médico; "acting commissioner" correto.
 - L1475–1477: bônus fala de "Type 1 hydrolyzed collagen that's already in BalanceMelt"; a fórmula é bicarbonato + gingerol + berberina + NAD+.
 - FAQ: numeração pula de 9 para 11.
+
+## Atualização 02/12 — Marketing Thesis e Product Build Up finais (docx do usuário)
+Fala da Valerie (47 lb, guarda-roupa, Wolfie) movida do fim do SM II para o Product Build Up; depoimento antigo da Valerie no PBU removido; linha do pronto-socorro (gota sublingual) removida; clipe da NBC ajustado ao áudio real.
+
+| Bloco | Antes | Agora | Δ |
+|---|---|---|---|
+| Marketing Thesis | 3.213 | 3.037 | −176 |
+| Product Build Up | 1.691 | 1.616 | −75 |
+
+| Lead usada | Até $49 | 238 ppm | 196 ppm | 178 ppm | Total | Total a 238 |
+|---|---|---|---|---|---|---|
+| Lead 01 | 10.545 | 44:18 | 53:48 | 59:15 | 14.278 | 60:00 |
+| Lead 02 | 10.640 | 44:42 | 54:17 | 59:47 | 14.373 | 60:23 |
+| Lead 03 | 10.097 | 42:25 | 51:31 | 56:44 | 13.830 | 58:07 |
+
+Pendências novas: "Monjaro" (typo, é Mounjaro) no clipe da NBC; Sunny "That's bizarre" (sugerido "That's wild").
