@@ -1,0 +1,33 @@
+# 01 — AUDITORIA DA INTELIGÊNCIA INTERNA (Módulo 4)
+**Projeto:** WL-2 / BalanceMelt · **Data da auditoria:** 04/12/2026 · **Escopo:** tudo o que está no repositório antes de qualquer busca externa.
+
+## 4.1 Inventário
+| ID | Documento | Data | Período analisado | Categoria | Dados relevantes para jan/2027 | Confiabilidade | Classe | Aplicação |
+|---|---|---|---|---|---|---|---|---|
+| I-01 | `09-nova-vsl/04_ofertas_escaladas_jan2026_discord.md` | 04/12/2026 (prints do canal de 02/01–24/02/2026) | jan–fev/2026 | Campanhas escaladas | 5 vencedoras de janeiro (Gelatin/60 Minutes; Oat/Drew; Choco Burn/Drew+Oprah; Pumpkin/Kelly; Korean Ginger/Kelly), curvas de reação por post (15k→300k em 14–20 dias), domínios e funil (quiz→pit32), "um operador, vários truques" | Alta para formato/data/curva (observado); média para escala em $ (relato do usuário: gelatina ~$3M/dia) | DADOS INTERNOS VERIFICADOS (observação de mercado via canal próprio) | Referência comercial prioritária |
+| I-02 | `06-vsls-escaladas/analises/*` (9 análises) + `00_INDEX.md` + `raw/*` (transcrições) | 23–24/11/2026 | VSLs de 2025–2026 | Dissecação de concorrentes | Fichas (produto, mecanismo, formato, promessa, preço) de Oat Trick/LipoLess, Pink Gelatin/Gelatide, Bariatric Gelatin, Baking Soda/GutFit, Pink Salt/DropsMelt, Leaftide/Matcha, Gumitide, SodaTide, AlkaMelt; roteiro-mãe da família Collins/Oz/Ashton | Alta (texto integral) | DADOS DE MERCADO | Módulo 01 (autópsia) |
+| I-03 | `02-dissecacoes/ALKAMELT_dissecacao.md`, `08-comunicacao-e-logica/*`, `weight_loss_vsl_intelligence/*` | 23–30/11/2026 | AlkaMelt, Gumitide, SodaTide | Controle | Minutagem real do pitch (AlkaMelt 40:03 / 7.131 palavras; Gumitide 62:13; SodaTide 64:40), DNA de copy, pontos lógicos | Alta | DADOS DE MERCADO | Benchmark de tamanho/ritmo |
+| I-04 | `US_WEIGHT_LOSS_MARKET_INTELLIGENCE/02_VOICE_OF_CUSTOMER_REPORT.md` + `data/CUSTOMER_LANGUAGE.csv` | 19/11/2026 | 2024–nov/2026 | Voz do cliente | 119 linhas de linguagem; dores D1–D21, desejos E1–E14, crenças B, objeções O (deepfake = objeção dominante), 235 fontes | Média-alta (Reddit e comentários sub-representados; YouTube como proxy) | DADOS DE MERCADO | Módulos 10, 13, 15 |
+| I-05 | `…/03_VIDEO_FORMAT_INTELLIGENCE.md` + `data/VIDEO_FORMATS.csv` + `raw/F2_*` | 19/11/2026 | 2025–nov/2026 | Formatos e programas | Ratings do Today/Jenna & Sheinelle (1,38–1,42M), Oprah Podcast menopausa 1,91M/mês, Jillian virou política, canais 50+ (Nurse Julie etc.), ranking de formatos | Alta para views; média para ratings (trade press) | DADOS DE MERCADO | Módulos 03, 04 |
+| I-06 | `…/04_VIRAL_INGREDIENTS_RESEARCH.md` + `data/INGREDIENT_TRENDS.csv` (41 itens pontuados) | 19/11/2026 | 90 dias | Ingredientes | Gelatina saturada; baking soda platô; pré-pico: creatina 40+, fibra/psyllium, black seed oil, cortisol cocktail; ciclo de vida das tricks | Alta (orgânico) | DADOS DE MERCADO | Módulo 07 |
+| I-07 | `…/data/GOOGLE_TRENDS.csv` (74 termos, pytrends, 3m/12m, rising queries) + `GOOGLE_TRENDS_SUMMARY.md` | 19/11/2026 | 12 meses até 19/11 | Séries temporais | gelatin trick −92% vs q1; baking soda 2ª onda (set/26) migrando para homens; cortisol cocktail acelerando; creatine for women em patamar alto; "GLP-1 friendly" subindo no varejo | Alta (coleta própria, índice relativo) | DADOS DE MERCADO | Módulo 08 (única série própria; Trends está bloqueado hoje) |
+| I-08 | `…/05_HOST_AND_EXPERT_INTELLIGENCE.md` + `data/HOSTS_EXPERTS.csv` | 19/11/2026 | 2026 | Personalidades | Hosts, experts, celebridades por relevância 40+ | Média | DADOS DE MERCADO | Módulo 05 |
+| I-09 | `…/06_COMPETITIVE_VSL_LANDSCAPE.md`, `07_BIG_IDEA_OPPORTUNITIES.md`, `08_CROSS_MARKET…`, `10_FINAL_VSL_RECOMMENDATIONS.md` | 19–20/11/2026 | — | Síntese anterior | Guardrails, big ideas, recomendação de nov (não considerava janeiro) | Média | HIPÓTESES ANTERIORES | Comparar com a decisão de jan |
+| I-10 | `09-nova-vsl/01_segmentos_reais_youtube.md`, `02_canais_youtube_persona.md`, `03_tv_janeiro_audiencia_2023-2026.md`, `05_padroes_janeiro_x_persona.md`, `06_ingredientes_trendy_jan2027.md` | 04/12/2026 | 2023–2026 | Pré-análise de janeiro | Segmentos reais (Kelly+Dra. Stanford; Drew+Valerie), canais por tipo, TV de janeiro 2023–2026, 10 padrões das vencedoras, ranking de ingredientes para jan | Média-alta | DADOS DE MERCADO + HIPÓTESES | Base dos módulos 02, 03, 04, 07 |
+| I-11 | `03-mecanismo/*`, `04-briefing/*`, `07-vsl/*` (roteiro PT e EN final, 14.081 palavras com Lead 03) | nov–dez/2026 | — | VSL em produção (BalanceMelt) | Mecanismo Estrogen Blackout → Menopause Acid Belly → relógio do ácido; elenco Drew/Valerie/Dra. Jordan/Sunny; campanha New Year, New Body; 3 leads | Alta (próprio) | DADOS INTERNOS (ativo em produção, sem resultado ainda) | O "Plano A" a ser julgado por esta pesquisa |
+| I-12 | `05-inteligencia-copy/00_CORE.md` + digests | nov/2026 | — | Copy | Regras de escrita, frameworks | Alta | — | Produção |
+| I-13 | `01-pesquisa/01-pesquisa-usuario-briefing.md` | 19/11/2026 | — | Briefing do usuário | Trends, Amazon, VSLs escaladas citadas pelo usuário | Média | HIPÓTESES ANTERIORES | Contexto |
+
+## 4.2 O que está desatualizado ou falta
+| Item | Situação | Ação nesta pesquisa |
+|---|---|---|
+| Google Trends | Última coleta 19/11/2026; a página está bloqueada nesta sessão | Usar a série interna + relatórios de terceiros (Módulo 08) |
+| Amazon / Walmart | Páginas bloqueadas; dados de nov/2026 só por imprensa | Módulo 09 via proxies (imprensa, relatórios) |
+| Reddit / TikTok / YouTube | Páginas bloqueadas; só snippets | Módulo 10 via snippets e fóruns abertos |
+| Resultados comerciais próprios | **LACUNA**: nenhuma métrica própria de VSL (CTR, CPA, ROAS) no repositório; a BalanceMelt ainda não rodou | Hierarquia de evidência cai para nível 4 (distribuição pública de campanhas) |
+| Escala em $ das vencedoras de jan/2026 | Só a gelatina tem número (relato: ~$3M/dia); as outras têm reações por post | Tratar reações como proxy de distribuição, não de lucro |
+| Status dos programas em dez/2026 (Kelly Clarkson Show, GMA3, Jennifer Hudson, Sherri) | Não verificado | Módulo 03 (agente) |
+| Ofertas do Discord de mar–dez/2026 | Não enviadas (usuário vai triar) | LACUNA: linha do tempo pós-janeiro incompleta |
+
+## 4.3 Hierarquia de evidências aplicada
+1. Resultados próprios: **ausentes**. 2. Audiência primária (Nielsen via trade press): parcial. 3. Séries temporais: coleta própria de Trends (19/11) + YouTube (1.801 vídeos). 4. Distribuição de campanhas: Discord (reações por post, bibliotecas de anúncios). 5. Conversas orgânicas: VOC (nov) + atualização (dez). 6. Indicadores indiretos: relatórios de tendência. 7. Opiniões: minhas inferências, sempre marcadas.
