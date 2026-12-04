@@ -31,3 +31,11 @@ Pectina cai (vende no corredor de conservas, mas é sazonal de verão; só nosta
 | Pectina | geleia de verão | não | avó de julho | fraco | 5ª |
 
 **Recomendação:** "The 5 O'Clock Pepper Shot" (alt.: The Hot Pepper Trick · The $1 Winter Pepper Ritual): água quente + uma volta do moedor + limão + hibisco (vermelho, fumegante, demonstrável na mesa do painel), 20 min antes do jantar. Mecanismo: piperina "abre a absorção" e acorda o sinal de saciedade antes da maior refeição do inverno; parede dos últimos 20 = açúcar do jantar. Produto em gotas: extrato de piperina + 2 ingredientes (lógica do gingerol). Ciência modesta → promessa em saciedade/açúcar estável, nunca libras/semana. Zero anúncio, fact-check ou busca contra (verificado 04/12).
+
+## Revisão final com o filtro "precisa ter onda" (04/12)
+Pimenta, amido de milho e pectina: zero vídeos (coleta de 1.801), zero busca, zero matéria → descartados. **Cravo** é o único que passa em despensa + inverno + caneca quente + sem VSL + onda medida:
+- YouTube: Berg "1 CLOVE in Your Coffee Every Morning" 8,86M/2 meses; Senior Health Hub 3,75M; Mandell "clove under your tongue 5 minutes" 3,27M; hindi "clove water before bed" 2,46M.
+- Busca: "clove water" 22–34 (índice relativo, 12 m), rising "can I drink clove water everyday" +190%, "clove water benefits for women" +50%. Cortisol cocktail = 2; gelatin = 5.
+- Imprensa: Noom "the new weight-loss trend"; Scary Mommy (TikTok); Banner Health; Cleveland Clinic; AOL; TrimRx 8 artigos; BoxLife "Clove activates natural GLP-1… wrong dose" (ângulo de receita errada já existe).
+- Reddit: não acessível (lacuna). Ciência: piloto humano pequeno (2019, fabricante), ratos 2026; eugenol. Segurança: insulina (hipoglicemia) e anticoagulantes → aviso obrigatório.
+**Formato ditado pela onda:** "The Clove Coffee Trick" (um cravo no café da manhã; caneca quente de inverno) + produto em gotas sublinguais ("a dose de eugenol debaixo da língua", eco do vídeo de 3,27M). Manhã não conflita com a noite da BalanceMelt. Ordem na linhagem química com onda: cravo > cortisol cocktail > black seed oil.
