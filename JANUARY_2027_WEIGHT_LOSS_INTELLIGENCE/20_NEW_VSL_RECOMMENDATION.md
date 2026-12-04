@@ -38,3 +38,8 @@ Para a metade cética de 65+ e para importar o formato que mais escalou em $ (ge
 1. Ingrediente da nova: cravo (recomendação após o veto ao psyllium), com canela e hibisco como secundários; alternativas de despensa: hibisco como frente (cor) ou black seed oil (já é gota, mas não é cozinha americana).
 2. Protagonista real com lipsync (Kathy) ou arquétipo original (E: "a mulher de 78 que provou"). Kathy dá o gatilho de janeiro; o arquétipo dá segurança jurídica.
 3. Cenário: painel (minha recomendação) ou podcast.
+
+## Atualização 04/12 — formato pronto: The View real (Whoopi, Joy, Sunny, Dra. Ania, Oprah), fev/2026
+Decisão do usuário: usar o segmento real do The View (https://www.youtube.com/watch?v=aFCaYyKUUKQ) como moldura da VSL nova. Mudanças: convidada = Oprah (Kathy Bates vira citação da semana 2); a "parede dos últimos 20" ganha dona (Oprah parou 6 meses e reganhou ~20 lb, dito por ela no programa).
+Montagem: cold open real (Oprah "I felt they were right"; Ania "biology, not willpower"; Joy pré-diabética; Whoopi "almost 300 pounds") → virada em lipsync (Whoopi: "e quem parou?") → Oprah real (20 lb de volta, "I was so ill-informed") → médica nossa explica a parede dos últimos 20 → panelista cética nomeia gelatina/bicarbonato de manhã/pílula → ritual dos 2 cravos antes do jantar na mesa (copo vermelho, tira de glicose) → infraestrutura AlkaMelt.
+Cuidados: Oprah e Ania só com falas reais (deepfake da Ania já denunciado pela Yale; as duas já usadas por SodaTide/AlkaMelt); tudo novo vai para a médica nossa e para a panelista nova; cenário genérico após o cold open (sem ABC); gancho de atualidade = 1 ano de "Enough" em 13/01. Próximo passo: transcrição do segmento para dissecação minuto a minuto e modelagem bloco a bloco.
