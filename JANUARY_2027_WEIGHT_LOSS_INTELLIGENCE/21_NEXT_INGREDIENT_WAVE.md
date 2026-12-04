@@ -17,3 +17,17 @@ Não é comida nem erva: caixinha branca/cristal de armário de avó, não se co
 ## Recomendação
 Pectina como truque da VSL nova: "The Apple Jelly Trick" / "The $1 Sure-Jell Shot" (alt.: Grandma's Jam Trick · Fruit Pectin Ritual). 20 min antes do jantar (fora da noite da BalanceMelt). Herda a audiência da gelatina com a correção "cola animal vs geleia de fruta". Se "fibra" for vetada mesmo no corredor de geleia, a sucessora é o amido resistente. Cravo fica como plano B na linhagem de tempero.
 Verificação 04/12: nenhuma das três aparece em anúncio, fact-check ou busca (janela aberta; demanda não comprovada).
+
+## Revisão com os filtros do usuário (04/12): "vende e usa toda semana" + inverno de janeiro
+Pectina cai (vende no corredor de conservas, mas é sazonal de verão; só nostalgia 60+). Janeiro = frio, escuro às 17h, sopa/gravy/forno, caneca quente, jantar como maior refeição. O copo frio perde para a caneca fumegante (Choco Burn, gengibre e aveia eram de inverno).
+
+| Candidato | Presença no inverno | Formato quente | Folclore | Antes do jantar | Veredito |
+|---|---|---|---|---|---|
+| **Pimenta-do-reino** | mesa todo dia; sopas | água quente + pimenta + limão (remédio de avó para gripe) | forte | perfeito ("shot quente das 17h") | **1ª: sucessora do sal, versão de inverno** |
+| Amido de milho (Argo) | gravy/sopa/torta, auge dez–jan | slurry morno | médico (amido cru para açúcar noturno em diabéticos) | bom, mas uso médico é à noite (BalanceMelt) | 2ª |
+| Cremor tártaro | confeitaria de festas | cidra quente | fraco | médio | coadjuvante |
+| Cravo/canela | presunto, cidra, torta | sim | forte | bom | plano B (linhagem tempero) |
+| Hibisco | chá quente vermelho | sim | médio | bom | cor/caneca para qualquer um |
+| Pectina | geleia de verão | não | avó de julho | fraco | 5ª |
+
+**Recomendação:** "The 5 O'Clock Pepper Shot" (alt.: The Hot Pepper Trick · The $1 Winter Pepper Ritual): água quente + uma volta do moedor + limão + hibisco (vermelho, fumegante, demonstrável na mesa do painel), 20 min antes do jantar. Mecanismo: piperina "abre a absorção" e acorda o sinal de saciedade antes da maior refeição do inverno; parede dos últimos 20 = açúcar do jantar. Produto em gotas: extrato de piperina + 2 ingredientes (lógica do gingerol). Ciência modesta → promessa em saciedade/açúcar estável, nunca libras/semana. Zero anúncio, fact-check ou busca contra (verificado 04/12).
